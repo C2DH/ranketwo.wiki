@@ -7,6 +7,16 @@ Each document is identified by a `slug` and can be referenced in units and assig
 ## A quick example
 In order to cite the paper `Towards A New Digital Historicism? Doing History in the Age of Abundance`, check the corresponding slug in the documents table [_data/documents.yaml](https://github.com/C2DH/ranketwo/blob/master/_data/documents.yaml), you will find: `fickers-towards-digital-historicism-age-abundance`.
 To cite in the text, you simply create a markdown link [ref](fickers-towards-digital-historicism-age-abundance) linking to the slug. The runtime script in the page will cite it appropriately according to the bibliographic reference specified in the google spreadsheet.
+To display the document (e.g. an image) in a text, simply 
 
-## Different outputs: reference or iframe?
-[tbc]
+- get the slug from the table, e.g. `delalande-vincent-historien-cyborg`
+- add the slug to the `documents` list in components, units and assignment markdown files (in yaml front matter)
+
+## Different outputs: simple bibliographic reference or iframe?
+If you want to add a reference inside the markdown text, is as easy as adding a **markdown link** using specific text:
+
+- `[cit](delalande-vincent-historien-cyborg)` will be rendered as: `(Nicolas Delalande, Julien Vincent, 2011)` in the html page, linked to the external url specified in the table, in this case [(Nicolas Delalande, Julien Vincent, 2011)](https://www.cairn.info/revue-d-histoire-moderne-et-contemporaine-2011-5-page-5.htm)
+
+- `[ref](delalande-vincent-historien-cyborg)` will be rendered as simple inline reference: Nicolas Delalande, Julien Vincent, *Portrait de l''historien-ne en cyborg*, 2011 [(link)](https://www.cairn.info/revue-d-histoire-moderne-et-contemporaine-2011-5-page-5.htm)
+
+- `[card](delalande-vincent-historien-cyborg)` will be rendered as a **block element** containing the **thumbnail** and a few metadata in a form of a ["bootstrap card"](https://getbootstrap.com/docs/4.0/components/card/). This option should be used only when we have a thumbnail for that.
