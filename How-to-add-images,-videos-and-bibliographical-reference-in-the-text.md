@@ -1,7 +1,7 @@
 Add images:
 1. create a slug in: https://docs.google.com/spreadsheets/d/1kRGo8pfsXjugWRRM3H5T2Ew-sHtGiqDPH0grV74y5MA/edit?usp=sharing 
 2. upload image in assets - images 
-2. Upload the image in data - documents: slug: ranke-stamp 
+2. Enter metadata into:  documents: slug: ranke-stamp 
 3. in the units and assignments add the slug in the metadata: first as **slug: ranke-stamp**
  below that as as **type: image**
 
