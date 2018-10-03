@@ -1,6 +1,6 @@
 Add images:
-1. upload image in ??????
-2. create an entry for the image in ?????? and define a slug ??????
+1. upload image in assets - images 
+2. Create a slug of that image in 
 
 
 add videos 
