@@ -1,6 +1,23 @@
 Add images:
 1. upload image in assets - images 
-2. Create a slug of that image in 
+2. Create a slug of that image in data - documents:
+
+ title: '175th day of birth of Leopold von Ranke (1795–1886)'
+    slug: ranke-stamp
+    type: image
+    data:
+        title:
+            en_us: '175th day of birth of Leopold von Ranke (1795–1886)'
+        author: 'Julius Schrader'
+        date:
+            en_us: 2009
+        abstract:
+            en_us: "Public Domainview terms\nFile:DBPB 1970 377 Leopold von Ranke.jpg\nCreated: 1 January 2009"
+        year: 2009
+    url: 'https://drive.google.com/open?id=1QtZPsaB2hNAX8LeiILQS-fd-NMPTV9hs'
+    _id: eff74216c8904abab2907b97e2b7f0d0
+    _resolved: true
+    attachment: ranke-stamp.jpg
 
 
 add videos 
