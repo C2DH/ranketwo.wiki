@@ -29,19 +29,20 @@ example:
 2. Then the literature reference has to be added in **document yaml table** in [_data/documents.yaml](https://github.com/C2DH/ranketwo/blob/master/_data/documents.yaml) with all the related metadata 
 
 example:
-    title: 'Zeugnisse Überlebender der Shoah in den digitalen Medien'
-    slug: bothe-zeugnisse-uberlebender-der-shoah
+    
+    title: 'Towards A New Digital Historicism? Doing History in the Age of Abundance'
+    slug: fickers-towards-digital-historicism-age-abundance
     type: link
     data:
         title:
-            en_us: 'Zeugnisse Überlebender der Shoah in den digitalen Medien'
-        author: 'Alina Bothe'
+            en_us: 'Towards A New Digital Historicism? Doing History in the Age of Abundance'
+        author: 'Andreas Fickers'
         date:
-            en_us: 2015
-        year: 2015
-        reference: 'Alina Bothe, Zeugnisse Überlebender der Shoah in den digitalen Medien. Eine quellenkritische Reflexion '
-    url: 'http://www.zentrum-juedische-studien.de/person/bothe-alina/publikationen/'
-    _id: caefa4fe9b084e2e85f60f8986677cea
+            en_us: 2012
+        year: 2012
+    url: 'http://rdbg.tuxic.nl/euscreen-ojs/index.php/view/article/view/jethc004'
+    _id: e9d52ee7927144c09335cf4fe5d29442
+
 -
 To cite in the text, you simply create a markdown link [ref](fickers-towards-digital-historicism-age-abundance) linking to the slug. The runtime script in the page will cite it appropriately according to the bibliographic reference specified in the google spreadsheet.     
 To display the document (e.g. an image) in a text, simply 
