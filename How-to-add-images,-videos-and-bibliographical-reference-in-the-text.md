@@ -2,12 +2,12 @@
 
 1. create a slug in: https://docs.google.com/spreadsheets/d/1kRGo8pfsXjugWRRM3H5T2Ew-sHtGiqDPH0grV74y5MA/edit?usp=sharing 
 
-dsc-skill-training |
+dsc-skill-training|
 Phd Skill Training; Exploring the origin and use of the term  Digital Source Criticism |
- link |	
-/assets/images/DSC-skill-training.jpg	|
- 2017	2017	| 
-(abstract) this is bla bla 														
+ link|	
+/assets/images/DSC-skill-training.jpg|
+ 2017	2017| 
+(abstract) this is bla bla| 														
 
 2. upload image in assets - images 
 
@@ -17,17 +17,27 @@ Phd Skill Training; Exploring the origin and use of the term  Digital Source Cri
 
 example:  
 
-   title: 'Phd Skill Training, 30/31-10-2017: Exploring the origin and use of the term  Digital Source Criticism '
-    slug: dsc-skill-training
-    type: link
-    data:
-        date:
-            en_us: 2017
-        year: 2017
-        abstract:
-            en_us: 'this is bla bla '
-    attachment: /assets/images/DSC-skill-training.jpg
-    _id: 077d152cae3240ffa6935ddd7d864014
+title: 'Phd Skill Training, 30/31-10-2017: Exploring the origin and use of the term  Digital Source Criticism '
+
+slug: dsc-skill-training
+    
+type: link
+    
+data:
+        
+date:
+            
+en_us: 2017
+        
+year: 2017
+        
+abstract:
+            
+en_us: 'this is bla bla '
+    
+attachment: /assets/images/DSC-skill-training.jpg
+    
+_id: 077d152cae3240ffa6935ddd7d864014
 
 4. 
 
