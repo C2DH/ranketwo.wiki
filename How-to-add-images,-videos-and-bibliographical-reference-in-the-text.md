@@ -179,8 +179,43 @@ order: 6
 
 4. then insert in the place where you want the clip 
 
+Newspapers have become an important media since the 19th century and offer valuable information about events and opinions in our past and present societies. The massive digitization of newspapers, ongoing in many (national) libraries, holds the promise a bonanza of data for historical research. However, in the process of creating online access to digitized newspaper, choices are made and changes occur that affect the informational and artefactual value of a source, and which historians should be able to identify and understand. What appears on your screen at home, is quite different from what you can hold in your hand in the archive.
+Moreover, National Libraries deal with all kinds of financial, legal and technical constraints, which together with their own institutional history, determine their digitization policy. Some libraries outsource the work of processing and exploiting the data through public-private partnerships with companies. This assignment covers two approaches: 1. You are asked to consider the choices made and technologies used for the digitization and online publication of various newspapers, 2. You will explore the diversity of news covergage and exploit the opportunities of online access to newspapers by conducting comparative research.
+
+[card](tom-tryniski)
+
+<!-- more -->
+<!-- briefing-student -->
+### Instruction
+
+<!-- section-contents -->
+To sensitize you to the subject of digitization of newspapers, watch these clips on two large scale digitization projects, one in the Unites States that discusses all the aspects of the goal of the project and the digitization process: [Chronincling America](https://www.youtube.com/watch?v=LclIm9s7Iho), and one in Europe, [Europeana Newspapers](https://www.youtube.com/watch?v=5G6v00Z8CyQ) that is meant for promotion of the project. Also watch the [clip about retired engineer Tom Tryniski](https://www.youtube.com/watch?v=KVWDX6oaYCg&feature=youtu.be), who took up the task of digitizing a gigantic corpus of newspapers and offering them online free of charge.
+
+Then go through the key questions that should be asked when applying source criticism to digitized newspapers:
+
+Selection
+
+- Why was this collection selected for digitization?
+- Is it complete? Which part of the collection is covered?
+- Is it representative?
+
+Transformation from analogue to digital source
+
+- How were the newspaper processed? Have all newspapers titles been processed in the same way?
+- What is the appearance of the original newspaper? Are they in black and white or in color? What is the color of the paper? Is this visible on your screen?
+- Was the digitisation carried out from microfilms or from hard copies?
+- What color makes the reading easier in the digital form?
+- How does digitization handle differences between newspapers coming from different periods?
+
+Retrieval
+
+- Are the newspapers searchable? Can we apply full text search on their content?
+- What is the quality of the Optical Character Recognition process?
+- Has article segmentation been applied? Can we search within advertisements, images ?
 
 
+
+**TEXT OF DANIELE GUIDO **
 
 The runtime script in the page will cite it appropriately according to the bibliographic reference specified in the google spreadsheet.     
 To display the document (e.g. an image) in a text, simply 
