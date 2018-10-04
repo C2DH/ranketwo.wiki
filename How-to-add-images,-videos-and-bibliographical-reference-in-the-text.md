@@ -6,14 +6,11 @@ dsc-skill-training |Phd Skill Training; Exploring the origin and use of the term
 
 2. upload image in assets - images 
 
+/Users/stefaniascagliola/Desktop/Screen Shot 2018-10-04 at 13.20.02.png
 
+3. Enter metadata into:  folder documents:     example: slug:  
 
-2. Enter metadata into:  folder documents:     example: slug: ranke-stamp 
-3. in the units and assignments add the slug in the metadata: first as **slug:dsc-skill-training**
- below that as as **type: image**
-
-example: 
-    title: 'Phd Skill Training, 30/31-10-2017: Exploring the origin and use of the term  Digital Source Criticism '
+ title: 'Phd Skill Training, 30/31-10-2017: Exploring the origin and use of the term  Digital Source Criticism '
     slug: dsc-skill-training
     type: link
     data:
@@ -25,6 +22,10 @@ example:
     attachment: /assets/images/DSC-skill-training.jpg
     _id: 077d152cae3240ffa6935ddd7d864014
 
+4. 
+
+Add slug in metadata of the document in which you want the image to appear 
+   
 
 **Add Literature**
 1. A literature reference should first be added in a google spreadsheet with all its metadata, it should be represented through a slug 
