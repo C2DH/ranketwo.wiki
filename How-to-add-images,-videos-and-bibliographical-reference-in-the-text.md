@@ -122,7 +122,39 @@ and then in the document:
 tom-tryniski	"Amateur Beats Gov't at Digitizing Newspapers: Tom Tryniski's Weird, Wonderful Website
 "	video	https://youtu.be/KVWDX6oaYCg					2013
 
-2. then insert in 
+2. then insert in yaml documents:
+
+ title: "Amateur Beats Gov't at Digitizing Newspapers: Tom Tryniski's Weird, Wonderful Website\n"
+    slug: tom-tryniski
+    type: video
+    data:
+        embed:
+            version: '1.0'
+            html: "\n<iframe width=\" 480\"  height=\"100%\" src=\"https://www.youtube.com/embed/KVWDX6oaYCg?feature=oembed\" frameborder=\"0\" allowfullscreen=\"allowfullscreen\"></iframe>\n"
+            width: 480
+            provider_name: YouTube
+            author_name: ReasonTV
+            title: 'Amateur Beats Gov''t at Digitizing Newspapers: Tom Tryniski''s Weird, Wonderful Website'
+            url: 'https://youtu.be/KVWDX6oaYCg'
+            thumbnail_width: 480
+            height: 270
+            thumbnail_url: 'https://i.ytimg.com/vi/KVWDX6oaYCg/hqdefault.jpg'
+            author_url: 'https://www.youtube.com/user/ReasonTV'
+            type: video
+            provider_url: 'https://www.youtube.com/'
+            thumbnail_height: 360
+        year: 2013
+        date_published:
+            en_us: 2013
+        abstract:
+            en_us: 'One computer expert working alone has built a historic newspaper site (http://fultonhistory.com) that''s orders of magnitude bigger and more popular than one created by a federal bureaucracy with millions of dollars to spend. Armed only with a few PCs and a cheap microfilm scanner, Tom Tryniski has played David to the Library of Congress'' Goliath.'
+    url: 'https://youtu.be/KVWDX6oaYCg'
+    _id: d8b0a7c60ce3481a899e33bc04bed3eb
+    _resolved: true
+
+3. then insert into metadata of document
+
+
 
 
 
