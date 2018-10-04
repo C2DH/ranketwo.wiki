@@ -13,7 +13,9 @@ Phd Skill Training; Exploring the origin and use of the term  Digital Source Cri
 
 /Users/stefaniascagliola/Desktop/Screen Shot 2018-10-04 at 13.20.02.png
 
-3. Enter metadata into:  folder documents: example: slug:  
+3. Enter metadata into:  folder documents: 
+
+example:  
 
    title: 'Phd Skill Training, 30/31-10-2017: Exploring the origin and use of the term  Digital Source Criticism '
     slug: dsc-skill-training
@@ -63,7 +65,38 @@ To cite in the text, you simply create a markdown link
 
 [ref](fickers-towards-digital-historicism-age-abundance) linking to the slug. 
 
-See how this is done in the page 'Defining Digital Source Criticism' 
+See how this is done in the page 'Defining Digital Source Criticism' first in the metadata:
+
+---
+layout: page
+lang: en
+permalink: /define-dsc/
+link: /define-dsc/
+title: What is Digital Source Criticism
+documents:
+- dsc-skill-training
+- quelle
+- bothe-zeugnisse-uberlebender-der-shoah
+- delalande-vincent-historien-cyborg
+- hughes-lang-transmutability-decontextualization
+- **fickers-towards-digital-historicism-age-abundance**
+- hjorland-information-digital-literacy
+- kirschbaum-digital-forensics-cultural-heritage
+- margulies-digitale-geschichtswissenschaft-einfuhrung
+- mounier-ouvrir-atelier-historien
+- owens-digital-sources-digital-archives
+- rheingold-crapp-detection
+- schreiber-genuine-internetdaten-quellen
+- solberg-advances-history-rhetoric
+- sternfeld-understanding-quantum-age
+- terras-digitisation-resources-humanities
+- treleani-recontextualisation-audiovisuels
+- wettlaufer-erkenntnisse-digitalisierte-geschichtswissenschaft-hermeneutischen
+- zaagsma-digital-history
+---
+
+and then in the document: 
+
 
 
 
