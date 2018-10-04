@@ -154,6 +154,30 @@ tom-tryniski	"Amateur Beats Gov't at Digitizing Newspapers: Tom Tryniski's Weird
 
 3. then insert into metadata of document
 
+---
+layout: assignment
+unit: archival-digital-turn
+authors:
+  - estelle-bunout
+  - marten-during
+lang: en
+title: "The Digitisation of Newspapers: how to turn a page?"
+cover:
+tags:
+  - media history
+  - web research
+  - conversion from analogue to digital
+requirements: Fast WIFI connection, scissors and paper
+outcomes:
+ - Understand how the process works of selection, digitization and online publishing of newspapers 
+ - Understand what changes occur when newspapers are turned from paper to digital files 
+ - Understand what the affordances are of online access to massive amounts of digitized newspapers 
+documents:
+ - tom-tryniski
+order: 6
+---
+
+4. then insert in the place where you want the clip 
 
 
 
