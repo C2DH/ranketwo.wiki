@@ -1,28 +1,30 @@
 **Add images:**
 
 1. create a slug in: https://docs.google.com/spreadsheets/d/1kRGo8pfsXjugWRRM3H5T2Ew-sHtGiqDPH0grV74y5MA/edit?usp=sharing 
+
+dsc-skill-training |Phd Skill Training; Exploring the origin and use of the term  Digital Source Criticism | link |	/assets/images/DSC-skill-training.jpg	| 2017	2017	| (abstract) this is bla bla 														
+
 2. upload image in assets - images 
+
+
+
 2. Enter metadata into:  folder documents:     example: slug: ranke-stamp 
-3. in the units and assignments add the slug in the metadata: first as **slug: ranke-stamp**
+3. in the units and assignments add the slug in the metadata: first as **slug:dsc-skill-training**
  below that as as **type: image**
 
 example: 
- title: '175th day of birth of Leopold von Ranke (1795–1886)'
-    slug: ranke-stamp
-    type: image
+    title: 'Phd Skill Training, 30/31-10-2017: Exploring the origin and use of the term  Digital Source Criticism '
+    slug: dsc-skill-training
+    type: link
     data:
-        title:
-            en_us: '175th day of birth of Leopold von Ranke (1795–1886)'
-        author: 'Julius Schrader'
         date:
-            en_us: 2009
+            en_us: 2017
+        year: 2017
         abstract:
-            en_us: "Public Domainview terms\nFile:DBPB 1970 377 Leopold von Ranke.jpg\nCreated: 1 January 2009"
-        year: 2009
-    url: 'https://drive.google.com/open?id=1QtZPsaB2hNAX8LeiILQS-fd-NMPTV9hs'
-    _id: eff74216c8904abab2907b97e2b7f0d0
-    _resolved: true
-    attachment: ranke-stamp.jpg
+            en_us: 'this is bla bla '
+    attachment: /assets/images/DSC-skill-training.jpg
+    _id: 077d152cae3240ffa6935ddd7d864014
+
 
 **Add Literature**
 1. A literature reference should first be added in a google spreadsheet with all its metadata, it should be represented through a slug 
