@@ -2,15 +2,20 @@
 
 1. create a slug in: https://docs.google.com/spreadsheets/d/1kRGo8pfsXjugWRRM3H5T2Ew-sHtGiqDPH0grV74y5MA/edit?usp=sharing 
 
-dsc-skill-training |Phd Skill Training; Exploring the origin and use of the term  Digital Source Criticism | link |	/assets/images/DSC-skill-training.jpg	| 2017	2017	| (abstract) this is bla bla 														
+dsc-skill-training |
+Phd Skill Training; Exploring the origin and use of the term  Digital Source Criticism |
+ link |	
+/assets/images/DSC-skill-training.jpg	|
+ 2017	2017	| 
+(abstract) this is bla bla 														
 
 2. upload image in assets - images 
 
 /Users/stefaniascagliola/Desktop/Screen Shot 2018-10-04 at 13.20.02.png
 
-3. Enter metadata into:  folder documents:     example: slug:  
+3. Enter metadata into:  folder documents: example: slug:  
 
- title: 'Phd Skill Training, 30/31-10-2017: Exploring the origin and use of the term  Digital Source Criticism '
+   title: 'Phd Skill Training, 30/31-10-2017: Exploring the origin and use of the term  Digital Source Criticism '
     slug: dsc-skill-training
     type: link
     data:
@@ -26,7 +31,7 @@ dsc-skill-training |Phd Skill Training; Exploring the origin and use of the term
 
 Add slug in the document in which you want the image to appear 
 
-[block](dsc-skill-training)
+[block]  (dsc-skill-training)
    
 
 **Add Literature**
