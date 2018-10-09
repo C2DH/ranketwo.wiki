@@ -14,36 +14,15 @@ example
 
 /Users/stefaniascagliola/Desktop/Screen Shot 2018-10-04 at 13.20.02.png
 
-3. Enter metadata into:  folder documents: 
-
-example:  
-
-title: 'Phd Skill Training, 30/31-10-2017: Exploring the origin and use of the term  Digital Source Criticism '
-
-slug: dsc-skill-training
-    
-type: link
-    
-data:
-        
-date:
-            
-en_us: 2017
-        
-year: 2017
-        
-abstract:
-            
-en_us: 'this is bla bla '
-    
-attachment: /assets/images/DSC-skill-training.jpg
-    
-_id: 077d152cae3240ffa6935ddd7d864014
 
 4. 
 
-Add slug in the document in which you want the image to appear 
+Add slug in the metadata in the list of documents
 
+
+
+
+ in which you want the image to appear 
 [block]  (dsc-skill-training)
    
 
