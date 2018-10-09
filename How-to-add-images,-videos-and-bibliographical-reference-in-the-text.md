@@ -4,10 +4,15 @@
 
 example 
 1st row - slug: dsc-skill-training|
+
 2nd row - title: Phd Skill Training; Exploring the origin and use of the term  Digital Source Criticism |
+
 3rd row -  link: /assets/images/DSC-skill-training.jpg|
-4th row - start date 2017	2017| 
+
+4th row - start date 2017	
+ 
 5th row - end date 2017
+
 6th row - abstract-  this is bla bla| 														
 
 2. upload image in assets - images 
@@ -19,12 +24,42 @@ example
 
 Add slug in the metadata in the list of documents
 
+---
+layout: page
+lang: en
+permalink: /define-dsc/
+link: /define-dsc/
+title: What is Digital Source Criticism
+documents:
+- dsc-skill-training
+- quelle
+- bothe-zeugnisse-uberlebender-der-shoah
+- delalande-vincent-historien-cyborg
+- hughes-lang-transmutability-decontextualization
+- fickers-towards-digital-historicism-age-abundance
+- hjorland-information-digital-literacy
+- kirschbaum-digital-forensics-cultural-heritage
+- margulies-digitale-geschichtswissenschaft-einfuhrung
+- mounier-ouvrir-atelier-historien
+- owens-digital-sources-digital-archives
+- rheingold-crapp-detection
+- schreiber-genuine-internetdaten-quellen
+- solberg-advances-history-rhetoric
+- sternfeld-understanding-quantum-age
+- terras-digitisation-resources-humanities
+- treleani-recontextualisation-audiovisuels
+- wettlaufer-erkenntnisse-digitalisierte-geschichtswissenschaft-hermeneutischen
+- zaagsma-digital-history
+---
 
+Add code with slug in the place where you want it to appear
 
-
- in which you want the image to appear 
 [block]  (dsc-skill-training)
    
+
+to make sure the annotation in GitHub connects with the google sheet and appears in the YAML folder, in the file documents, it is necessary  ***to run the bash script on the server that automatically updates the documents***
+     
+
 
 **Add Literature**
 
@@ -33,28 +68,7 @@ Add slug in the metadata in the list of documents
 fickers-towards-digital-historicism-age-abundance|Towards A New Digital Historicism? Doing History in the Age of Abundance	link |	http://rdbg.tuxic.nl/euscreen-ojs/index.php/view/article/view/jethc004		|Towards A New Digital Historicism? Doing History in the Age of Abundance	|Andreas Fickers |	2012	| 2012																			
 
 
-2. Then the literature reference has to be added in **document yaml table** in [_data/documents.yaml](https://github.com/C2DH/ranketwo/blob/master/_data/documents.yaml) with all the related metadata 
-
-example:
-    
-    title: 'Towards A New Digital Historicism? Doing History in the Age of Abundance'
-    slug: fickers-towards-digital-historicism-age-abundance
-    type: link
-    data:
-        title:
-            en_us: 'Towards A New Digital Historicism? Doing History in the Age of Abundance'
-        author: 'Andreas Fickers'
-        date:
-            en_us: 2012
-        year: 2012
-    url: 'http://rdbg.tuxic.nl/euscreen-ojs/index.php/view/article/view/jethc004'
-    _id: e9d52ee7927144c09335cf4fe5d29442
-
--
-To cite in the text, you simply create a markdown link 
-
-[ref](fickers-towards-digital-historicism-age-abundance) linking to the slug. 
-
+2. then in the list of documents in the metadata of a page
 See how this is done in the page 'Defining Digital Source Criticism' first in the metadata:
 
 ---
@@ -104,6 +118,10 @@ and then in the document:
 
 {: .ml-3.mt-4.mb-2}
 [ref](hjorland-information-digital-literacy)
+
+
+to make sure the annotation in GitHub connects with the google sheet and appears in the YAML folder, in the file documents, it is necessary  ***to run the bash script on the server that automatically updates the documents***
+    
 
 **Add clip**
 
@@ -174,7 +192,8 @@ Retrieval
 - What is the quality of the Optical Character Recognition process?
 - Has article segmentation been applied? Can we search within advertisements, images ?
 
-
+to make sure the annotation in GitHub connects with the google sheet and appears in the YAML folder, in the file documents, it is necessary  ***to run the bash script on the server that automatically updates the documents***
+    
 
 **TEXT OF DANIELE GUIDO **
 
@@ -196,7 +215,7 @@ In order to cite the paper `Towards A New Digital Historicism? Doing History in 
 1. check the corresponding slug in the documents table [_data/documents.yaml](https://github.com/C2DH/ranketwo/blob/master/_data/documents.yaml), 
 you will find: `fickers-towards-digital-historicism-age-abundance`.
 
-To cite in the text, you simply create a markdown link [ref](fickers-towards-digital-historicism-age-abundance) linking to the slug. The runtime script in the page will cite it appropriately according to the bibliographic reference specified in the google spreadsheet.         (NOT CLEAR WHAT TO DO)
+To cite in the text, you simply create a markdown link [ref](fickers-towards-digital-historicism-age-abundance) linking to the slug. The runtime script in the page will cite it appropriately according to the bibliographic reference specified in the google spreadsheet.         
 To display the document (e.g. an image) in a text, simply 
 
 - get the slug from the table, e.g. `delalande-vincent-historien-cyborg`
