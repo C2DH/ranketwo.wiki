@@ -2,12 +2,13 @@
 
 1. create a slug in: https://docs.google.com/spreadsheets/d/1kRGo8pfsXjugWRRM3H5T2Ew-sHtGiqDPH0grV74y5MA/edit?usp=sharing 
 
-dsc-skill-training|
-Phd Skill Training; Exploring the origin and use of the term  Digital Source Criticism |
- link|	
-/assets/images/DSC-skill-training.jpg|
- 2017	2017| 
-(abstract) this is bla bla| 														
+example 
+1st row - slug: dsc-skill-training|
+2nd row - title: Phd Skill Training; Exploring the origin and use of the term  Digital Source Criticism |
+3rd row -  link: /assets/images/DSC-skill-training.jpg|
+4th row - start date 2017	2017| 
+5th row - end date 2017
+6th row - abstract-  this is bla bla| 														
 
 2. upload image in assets - images 
 
