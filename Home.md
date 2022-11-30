@@ -1,5 +1,2 @@
-Welcome to the ranketwo wiki!
+Welcome to the wiki of Ranke.2. This wiki provides mainly technical documentation about the project and serves principally the project internal collaborators. 
 
-I DON'T KNOW WHETHER THIS IS THE RIGHT PLACE FOR MY QUESTIONS, BUT WILL GIVE IT A SHOT:
-- what is the document 'ask the historian' in the pages section about? 
-- the same applies to 'index', does it belong to Ranke.2?
