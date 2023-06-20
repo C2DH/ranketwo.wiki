@@ -4,4 +4,8 @@ The lessons of Ranke.2 are of two types: lessons with components and assignments
 
 This page offers information about the structure of the components stored in the folder `/_units/`. Relevant information about the `assignments` is already available on [this page](https://github.com/C2DH/ranketwo/wiki/Structure-of-assignment/). The current page was created as a complement but also because the components are now also the base for creating the tutorials and this resulted to certain changes in the yaml metadata scheme. The scheme is presented in detail below. 
 
- 
+## Folders and files organization for lessons
+
+## Naming convention
+
+## Metadata scheme for lesson components (of which tutorials 
