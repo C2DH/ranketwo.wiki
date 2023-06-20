@@ -8,4 +8,29 @@ This page offers information about the structure of the components stored in the
 
 ## Naming convention
 
-## Metadata scheme for lesson components (of which tutorials 
+## Metadata scheme for lesson components (including tutorials) 
+
+Yaml metadata in _units/lesson-slug.md
+
+```
+layout: unit
+layout-type: tutorial [if not tutorial, then no layout-type field necessary in the metadata]
+lang: en [one of: en OR fr OR de]
+unit_id: here-lesson-slug [for ex. guide-collecting-tweets-netlytic]
+link: /u/here-lesson-slug/ [same for all three language files]
+permalink: /u/here-lesson-slug/ [add language prefix for fr and de, for ex. /de/u/guide-collecting-tweets-netlytic/] 
+title: Lesson title here [for ex. A guide to collecting tweets with Netlytic]
+~~requirements~~ 
+~~learning outcomes: [list of sentences]~~
+tags:
+author:
+  - author-slug [must exist in _data/people.yaml, for ex. frederic-clavert]
+date: YYYY-MM-DD
+toc: [one of values: on OR off]
+mediatype: id-source-type [one value - must exist in _data/tags.yaml] <!-- à noter ici: le field yaml est mediatype, l'explication utilise le terme source type, et le fichier s'appelle tags => cela fait beaucoup de termes différents pour la même chose, peut générer de la confusion? --> 
+research-phase: heuristics [one value - must exist in _data/research-phase.yaml]
+activity: web-scraping [maximum two values - must exist in _data/activities.md]
+cover:
+  url: link-towards-avatar-image-of-the-lesson [The link can either be a web url OR point to the /assets/images/ folder for ex. /assets/images/guide-collecting-tweets-netlytic/guide-netlytic-avatar.jpg)
+```
+
