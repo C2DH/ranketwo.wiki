@@ -6,6 +6,8 @@ This page offers information about the structure of the components stored in the
 
 ## Folders and files organization for lessons
 
+The files of the lessons are markdown files (`.md` extension). Whether lessons with assignments or tutorials, these units have a main `component` st
+
 ## Naming convention
 
 ## Metadata scheme for lesson components (including tutorials) 
