@@ -32,7 +32,8 @@ editors:
 publication_date: YYYY-MM-DD
 translation_date: YYYY-MM-DD
 toc: [one of values: on OR off]
-mediatype: id-source-type [one value - must exist in _data/tags.yaml] <!-- à noter ici: le field yaml est mediatype, l'explication utilise le terme source type, et le fichier s'appelle tags => cela fait beaucoup de termes différents pour la même chose, peut générer de la confusion? --> 
+mediatypes: 
+  - id-mediatype [must exist in _data/tags.yaml, for ex. web-social-media]
 research-phase: heuristics [one value - must exist in _data/research-phase.yaml]
 activity: web-scraping [maximum two values - must exist in _data/activities.md]
 cover:
