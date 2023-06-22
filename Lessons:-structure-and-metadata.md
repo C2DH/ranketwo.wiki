@@ -25,9 +25,12 @@ title: Lesson title here [for ex. A guide to collecting tweets with Netlytic]
 ~~requirements~~ 
 ~~learning outcomes: [list of sentences]~~
 tags:
-author:
+authors:
   - author-slug [must exist in _data/people.yaml, for ex. frederic-clavert]
-date: YYYY-MM-DD
+editors: 
+  - editor-slug [must must exist in _data/people.yaml] 
+publication_date: YYYY-MM-DD
+translation_date: YYYY-MM-DD
 toc: [one of values: on OR off]
 mediatype: id-source-type [one value - must exist in _data/tags.yaml] <!-- à noter ici: le field yaml est mediatype, l'explication utilise le terme source type, et le fichier s'appelle tags => cela fait beaucoup de termes différents pour la même chose, peut générer de la confusion? --> 
 research-phase: heuristics [one value - must exist in _data/research-phase.yaml]
