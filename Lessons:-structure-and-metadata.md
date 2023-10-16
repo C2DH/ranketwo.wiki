@@ -6,13 +6,35 @@ This page offers information about the structure of the components stored in the
 
 ## Folders and files organization for lessons
 
-The files of the lessons are markdown files (`.md` extension). Whether lessons with assignments or tutorials, these units have a main `component` st
+The files of the lessons are markdown files (`.md` extension). There are two types of lessons: 
+* lessons with assignments `layout: unit`
+* tutorials or technical guides `layout: unit`, `layout-type: tutorial`
+(see for more details the yaml [metadata scheme](#metadata-scheme) below. 
+
+The lessons are found in two folders: 
+* `ranketwo/_units`
+* `ranketwo/_assignments`
+
+The folder `_units` contains: 
+* three Markdown files of each lesson named after its slug: `SLUG-OF-THE-LESSON.md` and specifying the language (see below)
+* a folder for each lesson named after its slug: `SLUG-OF-THE-LESSON`
+
+The Markdown file of each lesson named after its slug contains basically the yaml metadata of the lesson and a very short abstract (the one that is displayed under the title of the lesson on the lesson's page). There are actually three files of this type for each lesson, and this is obligatory. Each file corresponds to one of the three languages the lessons are available: English, French, German. The language is stated in the slug: `SLUG-OF-THE-LESSON.md` or `SLUG-OF-THE-LESSON.en.md` for the English version; `SLUG-OF-THE-LESSON.fr.md` for the French version; and `SLUG-OF-THE-LESSON.de.md` for the German version. It is obligatory to create all three files when a lesson comes in, even if it is not tr     
+
+The folder of each lesson named after its slug contains two types of Markdown files files for each lesson, and each file exists in three languages (the language is specified in the slug of the lesson). 
+* Markdown file with the metadata of the video animation, three files, one for each language the lessons are available at. Example of a lesson file in English: `_units/archival-digital-turn/clip.en.md`
+* Markdown file with the metadata of the introduction of the lesson, three files, one for each language the lessons are available at. Example of a lesson file in French; `_units/archival-digital-turn/introduction.fr.md`
+
+
+
+ these units have a main `component` st
 
 ## Naming convention
 
-## Metadata scheme for lesson components (including tutorials) 
+## Metadata schemes for lesson components (including tutorials) 
 
-Yaml metadata in _units/lesson-slug.md
+### 
+Metadata of lesson in _units/lesson-slug.md
 
 ```
 layout: unit
@@ -40,3 +62,45 @@ cover:
   url: link-towards-avatar-image-of-the-lesson [The link can either be a web url OR point to the /assets/images/ folder for ex. /assets/images/guide-collecting-tweets-netlytic/guide-netlytic-avatar.jpg)
 ```
 
+### Metadata scheme of introduction of lesson 
+In `_units/[lesson-slug].[langcode].md`, for example `_units/archival-digital-turn/introduction.fr.md`
+ 
+```
+title: Introduction
+type: introduction
+parent: archival-digital-turn
+lang: fr
+link: /u/archival-digital-turn/
+```
+
+### Metadata scheme of clip of lesson 
+In  `_units/[lesson-slug]/clip.[langcode].md`, for example `_units/archival-digital-turn/clip.en.md`
+
+```
+title: "Animation: From archival to digital turn"
+type: clip
+lang: en
+parent: archival-digital-turn
+iframe: archival-to-digital-turn
+```
+
+## Metadata scheme for assignment component
+
+```
+layout: assignment
+unit: lesson-slug 
+lang: langcode (one of: en, fr, de)
+title: "Title of the lesson"
+cover:
+tags:
+requirements: 
+learning outcomes:
+  - [A short phrase explaining the learning outcome]
+documents:
+  - document-slug
+order: 1 (defines the order of display of the assignment)
+outcomes: [see with FredReis: why repeat the outcome?]
+ - Learning about the relationship between reproduction technology and reuse of material in the analogue era
+ - Learning to consult the Internet Archive
+ - Learning how digital technology and the web influence knowledge about an artist/photographer 
+```
