@@ -25,10 +25,6 @@ The folder of each lesson named after its slug contains two types of Markdown fi
 * Markdown file with the metadata of the video animation, three files, one for each language the lessons are available at. Example of a lesson file in English: `_units/archival-digital-turn/clip.en.md`
 * Markdown file with the metadata of the introduction of the lesson, three files, one for each language the lessons are available at. Example of a lesson file in French; `_units/archival-digital-turn/introduction.fr.md`
 
-
-
- these units have a main `component` st
-
 ## Naming convention
 
 ## Metadata schemes for lesson components (including tutorials) 
