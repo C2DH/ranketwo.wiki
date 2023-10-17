@@ -27,6 +27,8 @@ The folder of each lesson named after its slug contains two types of Markdown fi
 
 ## Naming convention
 
+The file and folder names are concise, descriptive and follow the kebab case, so they look like this: `guide-collecting-tweets-netlytic`   
+
 ## Metadata schemes for lesson components (including tutorials) 
 
 ### 
