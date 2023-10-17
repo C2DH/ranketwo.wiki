@@ -90,12 +90,10 @@ title: "Title of the lesson"
 cover:
 tags:
 requirements: 
-learning outcomes:
-  - [A short phrase explaining the learning outcome]
 documents:
   - document-slug
-order: 1 (defines the order of display of the assignment)
-outcomes: [see with FredReis: why repeat the outcome?]
+order: 1 (defines the order of display of the assignment on the html page)
+outcomes:
  - Learning about the relationship between reproduction technology and reuse of material in the analogue era
  - Learning to consult the Internet Archive
  - Learning how digital technology and the web influence knowledge about an artist/photographer 
