@@ -130,4 +130,9 @@ The title of each sub-assignment inside the file is of level 3:
 ```
 ### 1.c Applying Digital Source Criticism to Screenshots 
 ```  
-It is possible to define ids for these sections to obtain anchors. 
+It is possible to define ids for these sections to obtain anchors. In this case, the above can be as follows: 
+
+```
+### 1.c Applying Digital Source Criticism to Screenshots  {#dgs-to-screenshots}
+
+```
