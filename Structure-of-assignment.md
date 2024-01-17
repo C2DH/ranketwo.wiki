@@ -121,3 +121,13 @@ This is a simple introduction.
     Free text below, this completes the requirements and learning outcomes in the front matter.
 
 ```
+
+## Title levels for sections of the assignments 
+
+The title of the assignment corresponds to the `title` field of the yaml metadata of the assignment file. 
+The title of each sub-assignment inside the file is of level 3: 
+
+```
+### 1.c Applying Digital Source Criticism to Screenshots 
+```  
+It is possible to define ids for these sections to obtain anchors. 
